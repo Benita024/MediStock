@@ -8,7 +8,7 @@
 - [x] Define initial functional requirements
 - [x] Prepare proposed system architecture
 - [x] Design initial database schema
-- [ ] Review architecture and component interactions
+- [x] Review architecture and component interactions
 
 ### Research
 - [ ] Build literature review matrix

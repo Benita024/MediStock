@@ -67,7 +67,22 @@ Responsibilities:
 - Implement and compare replenishment strategies.
 - Evaluate inventory performance using defined metrics.
 
-### 2.7 Cloud Deployment Layer
+
+### 2.7 Shared Python Core Engine
+
+The forecasting, demand-shift detection, replenishment and simulation modules will be developed as reusable Python components independent of the Flask application.
+
+Responsibilities:
+- Provide reusable forecasting and demand-analysis functions.
+- Implement statistical demand-shift detection.
+- Calculate replenishment recommendations.
+- Execute inventory simulations and evaluate replenishment policies.
+- Allow both the Flask backend and standalone research scripts to use the same implementation.
+
+This separation ensures consistency between application outputs and research experiments.
+
+
+### 2.8 Cloud Deployment Layer
 **Platform: Amazon Web Services (AWS)**
 
 Responsibilities:
@@ -87,7 +102,21 @@ Responsibilities:
 8. Results are presented through the dashboard and reporting interfaces.
 9. The application will be deployed on AWS.
 
-## 4. Architectural Approach
+
+
+## 4. Shared Engine and Data Flow
+
+The Python core engine will operate independently of the Flask API.
+
+- The Flask backend will call the required Python modules when analytical or simulation operations are requested.
+- Standalone research scripts will use the same Python modules to conduct controlled experiments.
+- MongoDB will maintain operational application records.
+- Historical datasets will be stored in HDFS and processed using Apache Spark.
+- Processed datasets will be made available to the analytics and forecasting modules.
+
+Detailed simulation outputs will be stored as files, while experiment summaries and relevant metadata can be maintained in MongoDB.
+
+## 5. Architectural Approach
 
 The system will use a modular architecture with clearly separated responsibilities.
 
@@ -95,12 +124,12 @@ The frontend, backend, data processing, intelligence and simulation components w
 
 The initial implementation will prioritise a manageable application structure rather than introducing unnecessary distributed services.
 
-## 5. Deployment Approach
+## 6. Deployment Approach
 
 The application is planned to be deployed on Amazon Web Services (AWS).
 
 The deployment architecture and hosting services will be finalised during the cloud implementation phase after evaluating technical requirements and available resources.
 
-## 6. Architecture Status
+## 7. Architecture Status
 
 This document describes the proposed initial architecture. Component interfaces, data flows and deployment details will be refined during implementation.
