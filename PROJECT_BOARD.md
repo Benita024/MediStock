@@ -7,7 +7,7 @@
 - [x] Complete initial README.md
 - [x] Define initial functional requirements
 - [x] Prepare proposed system architecture
-- [ ] Design database schema
+- [x] Design initial database schema
 - [ ] Review architecture and component interactions
 
 ### Research
@@ -37,3 +37,4 @@
 - [x] Create development log
 - [x] Create project board
 - [x] Identify subject-specific requirements
+- [x] Initial MongoDB database design documented
