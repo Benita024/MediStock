@@ -5,6 +5,7 @@ from app.config import Config
 from app.extensions import mongo
 from app.routes.health import health_bp
 from app.routes.medicines import medicines_bp
+from app.routes.suppliers import suppliers_bp
 
 
 def create_app():
@@ -19,5 +20,6 @@ def create_app():
 
     app.register_blueprint(health_bp)
     app.register_blueprint(medicines_bp)
+    app.register_blueprint(suppliers_bp)
 
     return app

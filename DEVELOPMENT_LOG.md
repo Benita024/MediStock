@@ -115,3 +115,35 @@
 
 ### Issues and Blockers
 - No major issues encountered.
+
+## 15 December 2026 — Supplier Management
+
+### Work Completed
+- Created the Supplier Management API module.
+- Implemented supplier creation with input validation and duplicate-code checking.
+- Implemented API endpoints for:
+  - Adding a supplier (POST).
+  - Retrieving all suppliers (GET).
+  - Retrieving a supplier by ID (GET).
+  - Updating supplier details (PUT).
+  - Activating and deactivating suppliers (PATCH).
+- Registered the supplier blueprint with the Flask application.
+- Tested all five supplier API operations using PowerShell.
+- Verified supplier creation and updates in MongoDB Compass.
+- Tested supplier activation and deactivation.
+- Confirmed that supplier records retain their historical information when deactivated.
+
+### Decisions Made
+- Reused the shared MongoDB extension for supplier operations.
+- Adopted soft deactivation to preserve supplier records and their potential inventory relationships.
+- Kept supplier codes separate from MongoDB document IDs.
+
+### Pending Tasks
+- Add a unique MongoDB index on `supplier_code`.
+- Review additional supplier API validation and error-handling scenarios.
+- Update the project board.
+- Commit and push Supplier Management implementation to GitHub.
+- Begin Batch Management module.
+
+### Issues and Blockers
+- No major issues encountered.

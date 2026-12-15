@@ -16,6 +16,10 @@
 - [ ] Implement Batch Management module
 - [ ] Implement stock transactions and FEFO issuing
 - [ ] Implement expiry monitoring and alerts
+- [ ] Add unique MongoDB index on supplier_code
+- [ ] Review additional supplier API validation scenarios
+- [ ] Commit and push Supplier Management implementation
+- [ ] Implement Batch Management module
 
 ### Research
 - [ ] Build literature review matrix
@@ -66,3 +70,12 @@
 - [x] Create unique index on medicine_code
 - [x] Test medicine API operations
 - [x] Verify medicine records in MongoDB Compass
+
+### Supplier Management
+- [x] Implement supplier creation API
+- [x] Implement API to retrieve all suppliers
+- [x] Implement API to retrieve supplier by ID
+- [x] Implement supplier update API
+- [x] Implement supplier activation and deactivation API
+- [x] Test all supplier API operations
+- [x] Verify supplier records in MongoDB Compass
