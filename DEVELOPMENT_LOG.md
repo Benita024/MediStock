@@ -80,3 +80,38 @@
 - Complete project README.
 - Define functional requirements.
 - Design initial system architecture.
+
+
+## 15 December 2026
+
+### Work Completed
+- Set up the Flask backend development environment.
+- Installed and configured Flask, Flask-PyMongo, python-dotenv and Flask-CORS.
+- Installed and configured MongoDB Community Server.
+- Created the MediStock database and medicines collection.
+- Established and verified the Flask–MongoDB connection.
+- Implemented the medicine creation API with input validation and duplicate-code checking.
+- Implemented API endpoints for:
+  - Adding a medicine (POST).
+  - Retrieving all medicines (GET).
+  - Retrieving a medicine by ID (GET).
+  - Updating medicine details (PUT).
+  - Activating and deactivating medicines (PATCH).
+- Tested the implemented endpoints using PowerShell requests.
+- Verified medicine creation, retrieval, updating and status changes in MongoDB.
+- Created a unique ascending index on `medicine_code` to enforce database-level uniqueness.
+- Tested duplicate medicine-code protection.
+
+### Decisions Made
+- Separated the MongoDB extension into `app/extensions.py` for reuse across backend modules.
+- Adopted soft deactivation instead of permanent deletion to preserve historical inventory records.
+- Added database-level unique indexing as an additional safeguard against duplicate medicine codes.
+
+### Pending Tasks
+- Review and test additional API validation and error-handling scenarios.
+- Update project board and documentation.
+- Commit and push backend implementation to GitHub.
+- Begin Supplier Management module.
+
+### Issues and Blockers
+- No major issues encountered.

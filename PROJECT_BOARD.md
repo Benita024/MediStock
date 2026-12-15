@@ -1,4 +1,3 @@
-
 # MediStock — Project Board
 
 ## To Do
@@ -9,6 +8,14 @@
 - [x] Prepare proposed system architecture
 - [x] Design initial database schema
 - [x] Review architecture and component interactions
+
+### Backend Development
+- [ ] Review and test additional medicine API validation scenarios
+- [ ] Commit and push backend implementation to GitHub
+- [ ] Implement Supplier Management module
+- [ ] Implement Batch Management module
+- [ ] Implement stock transactions and FEFO issuing
+- [ ] Implement expiry monitoring and alerts
 
 ### Research
 - [ ] Build literature review matrix
@@ -25,6 +32,7 @@
 
 ## Done
 
+### Project Setup and Documentation
 - [x] Create project directory and initial structure
 - [x] Initialise Git repository
 - [x] Configure Git identity
@@ -38,3 +46,23 @@
 - [x] Create project board
 - [x] Identify subject-specific requirements
 - [x] Initial MongoDB database design documented
+
+### Backend Foundation
+- [x] Set up Python virtual environment
+- [x] Install and configure Flask dependencies
+- [x] Install and configure MongoDB Community Server
+- [x] Create MediStock database and medicines collection
+- [x] Establish Flask–MongoDB connection
+- [x] Implement and test backend health-check endpoint
+- [x] Configure shared MongoDB extension
+
+### Medicine Management
+- [x] Implement medicine creation API
+- [x] Implement API to retrieve all medicines
+- [x] Implement API to retrieve medicine by ID
+- [x] Implement medicine update API
+- [x] Implement medicine activation and deactivation API
+- [x] Add input validation and duplicate-code protection
+- [x] Create unique index on medicine_code
+- [x] Test medicine API operations
+- [x] Verify medicine records in MongoDB Compass
