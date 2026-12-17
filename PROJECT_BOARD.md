@@ -1,63 +1,64 @@
+
 # MediStock — Project Board
 
 ## To Do
 
-### Project Foundation
-- [x] Complete initial README.md
-- [x] Define initial functional requirements
-- [x] Prepare proposed system architecture
-- [x] Design initial database schema
-- [x] Review architecture and component interactions
-
 ### Backend Development
-- [ ] Review and test additional medicine API validation scenarios
-- [ ] Commit and push backend implementation to GitHub
-- [ ] Implement Supplier Management module
-- [ ] Implement Batch Management module
-- [ ] Implement stock transactions and FEFO issuing
+- [ ] Final review and commit Batch Management module
+- [ ] Implement stock issue transactions using FEFO
+- [ ] Implement stock transaction retrieval API
+- [ ] Prevent negative stock during issuing
 - [ ] Implement expiry monitoring and alerts
-- [ ] Add unique MongoDB index on supplier_code
-- [ ] Review additional supplier API validation scenarios
-- [ ] Commit and push Supplier Management implementation
-- [ ] Implement Batch Management module
+- [ ] Implement inventory dashboard APIs
+- [ ] Implement demand forecasting APIs
+- [ ] Implement demand shift detection
+- [ ] Implement replenishment decision support
 
 ### Research
 - [ ] Build literature review matrix
 - [ ] Refine research question and methodology
-- [ ] Plan inventory simulation
+- [ ] Design synthetic inventory datasets
+- [ ] Implement inventory simulation engine
+- [ ] Compare replenishment policies
+- [ ] Evaluate experimental results
+- [ ] Document research findings
+
+### Frontend
+- [ ] Set up React frontend
+- [ ] Design dashboard
+- [ ] Implement medicine and supplier management screens
+- [ ] Implement batch and inventory screens
+- [ ] Implement analytics and forecasting visualizations
 
 ### Subject Requirements
-- [ ] Big Data Analytics: Integrate Hadoop, MongoDB and Apache Spark
+- [ ] Big Data Analytics: Integrate Hadoop HDFS, MongoDB and Apache Spark
 - [ ] Cloud Computing: Deploy MediStock on AWS
 - [ ] Advanced ML: Implement and evaluate an advanced ML algorithm
 - [ ] R for Data Science: Confirm project requirements
 
 ## In Progress
+- [ ] Batch Management final review and Git checkpoint
 
 ## Done
 
 ### Project Setup and Documentation
 - [x] Create project directory and initial structure
-- [x] Initialise Git repository
-- [x] Configure Git identity
-- [x] Configure .gitignore
+- [x] Initialize Git repository
+- [x] Configure Git identity and .gitignore
 - [x] Create initial documentation files
 - [x] Create first Git commit
-- [x] Create public GitHub repository
-- [x] Connect local repository to GitHub
-- [x] Push initial commit to GitHub
-- [x] Create development log
-- [x] Create project board
+- [x] Create GitHub repository and push initial commit
+- [x] Create development log and project board
 - [x] Identify subject-specific requirements
-- [x] Initial MongoDB database design documented
+- [x] Document initial database design
 
 ### Backend Foundation
 - [x] Set up Python virtual environment
-- [x] Install and configure Flask dependencies
+- [x] Install Flask dependencies
 - [x] Install and configure MongoDB Community Server
-- [x] Create MediStock database and medicines collection
+- [x] Configure MongoDB single-node replica set
 - [x] Establish Flask–MongoDB connection
-- [x] Implement and test backend health-check endpoint
+- [x] Implement and test health-check endpoint
 - [x] Configure shared MongoDB extension
 
 ### Medicine Management
@@ -65,17 +66,32 @@
 - [x] Implement API to retrieve all medicines
 - [x] Implement API to retrieve medicine by ID
 - [x] Implement medicine update API
-- [x] Implement medicine activation and deactivation API
+- [x] Implement activation and deactivation API
 - [x] Add input validation and duplicate-code protection
 - [x] Create unique index on medicine_code
 - [x] Test medicine API operations
-- [x] Verify medicine records in MongoDB Compass
+- [x] Verify medicine records in MongoDB
 
 ### Supplier Management
 - [x] Implement supplier creation API
 - [x] Implement API to retrieve all suppliers
 - [x] Implement API to retrieve supplier by ID
 - [x] Implement supplier update API
-- [x] Implement supplier activation and deactivation API
-- [x] Test all supplier API operations
-- [x] Verify supplier records in MongoDB Compass
+- [x] Implement activation and deactivation API
+- [x] Create unique index on supplier_code
+- [x] Test supplier API operations
+- [x] Verify supplier records in MongoDB
+
+### Batch Management and Stock Foundation
+- [x] Implement batch creation API
+- [x] Implement API to retrieve all batches
+- [x] Implement API to retrieve batch by ID
+- [x] Validate medicine and supplier references
+- [x] Validate batch dates, quantity and unit cost
+- [x] Add duplicate batch protection
+- [x] Create unique compound batch index
+- [x] Implement atomic batch and initial receipt creation
+- [x] Create stock transaction collection records
+- [x] Add unique partial index for initial receipts
+- [x] Test batch validation and retrieval
+- [x] Verify batch and stock transaction records

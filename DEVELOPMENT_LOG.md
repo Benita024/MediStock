@@ -146,4 +146,32 @@
 - Begin Batch Management module.
 
 ### Issues and Blockers
-- No major issues encountered.
+- No major issues encountered.## 16–17 December 2026 — Batch Management and Stock Transaction Foundation
+### Work Completed
+- Implemented Batch Management API module.
+- Implemented batch creation with medicine and supplier reference validation.
+- Added batch number validation and duplicate protection.
+- Added manufacturing, expiry and receipt date validation.
+- Added positive quantity and finite, non-negative unit cost validation.
+- Implemented APIs to retrieve all batches and retrieve a batch by ID.
+- Configured MongoDB as a single-node replica set to support transactions.
+- Implemented atomic batch creation and initial stock receipt recording.
+- Added stock transaction records containing quantity changes and timestamps.
+- Created a compound unique index on medicine ID and batch number.
+- Created a partial unique index to prevent duplicate initial receipt transactions per batch.
+- Tested successful batch creation, retrieval, duplicate rejection, expired batch rejection and invalid unit cost rejection.
+- Verified two batch records and two corresponding initial stock transactions in MongoDB.
+### Decisions Made
+- Batch creation and initial stock receipt must be saved atomically.
+- Stock transactions will maintain an auditable inventory history.
+- Only one INITIAL_RECEIPT transaction is permitted per batch.
+- Multiple subsequent stock issue transactions must be permitted.
+- Expired batches cannot be received into active inventory.
+### Pending Tasks
+- Complete final code review and Git commit for Batch Management.
+- Implement stock issue transactions using FEFO.
+- Prevent negative stock during stock issuing.
+- Implement stock transaction retrieval APIs.
+- Implement expiry monitoring and alerts.
+### Issues and Blockers
+- No major blockers. Local MongoDB uses a single-node replica set, which supports transactions but does not provide redundancy.
